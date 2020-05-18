@@ -26,7 +26,7 @@ You can now open a web browser http://localhost:8080/ 2. You should see the Eure
 
 NOTE: If you forget to add the tag IPS-1.11.8-latest while using the repo.backbase.com/backbase-docker-releases/portal:IPS-1.11.8-latest image, it will automatically try to use the default tag, latest, and fail. Please always use the versions provided
 
-> docker run repo.backbase.com/backbase-docker-releases/registry
+`docker run repo.backbase.com/backbase-docker-releases/registry`
 Using default tag: latest
 Error response from daemon: manifest for repo.backbase.com/backbase-docker-releases/registry:latest not found: manifest unknown: The named manifest is not known to the registry.
 
@@ -50,13 +50,13 @@ services:
  
 Login first if you didn’t do it earlier
 
-docker login https://repo.backbase.com/backbase-docker-releases
+`docker login https://repo.backbase.com/backbase-docker-releases`
 
             
           
 And then just run:
 
-docker-compose up
+`docker-compose up`
 
             
           
